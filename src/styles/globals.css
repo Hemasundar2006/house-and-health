@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+/* App-wide base styling (kept minimal; most styling is Tailwind utilities). */
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: #0b1020;
+  color: #eaf1ff;
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* Respect reduced motion preferences. */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition-duration: 0.001ms !important;
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
