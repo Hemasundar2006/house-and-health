@@ -111,14 +111,14 @@ export function HousePrediction() {
               <div className="text-sm text-white/60">Submit inputs to see the predicted price.</div>
             )}
           </div>
-
+{/* 
           <div className="mt-5 rounded-card bg-white/5 p-4 ring-1 ring-white/10">
             <div className="text-xs font-semibold text-white/60">Configuration</div>
             <div className="mt-2 text-sm text-white/75">
               Set <span className="font-semibold text-white">VITE_HF_SPACE</span> to change the Space (default:{' '}
               <span className="text-white/85">hemasundarprojs/House_pred</span>).
             </div>
-          </div>
+          </div> */}
         </aside>
       </div>
     </Page>
